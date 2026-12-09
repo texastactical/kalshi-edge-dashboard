@@ -1,25 +1,25 @@
 {
-  "generated_utc": "2026-12-08 14:14 UTC",
+  "generated_utc": "2026-12-09 16:27 UTC",
   "summary": {
-    "total_bets": 88,
+    "total_bets": 101,
     "settled": 0,
-    "open": 88,
+    "open": 101,
     "win_rate": null,
     "pnl_dollars": 0.0,
     "gate_settled_needed": 20
   },
   "by_source": [
     {
-      "source": "mlb_edge/pythag-log5",
-      "bets": 46,
+      "source": "weather_v1_calibrated",
+      "bets": 50,
       "settled": 0,
       "wins": 0,
       "pnl": 0,
       "pnl_dollars": 0.0
     },
     {
-      "source": "weather_v1_calibrated",
-      "bets": 37,
+      "source": "mlb_edge/pythag-log5",
+      "bets": 46,
       "settled": 0,
       "wins": 0,
       "pnl": 0,
@@ -131,6 +131,10 @@
     {
       "day": "2026-12-01",
       "bets": 16
+    },
+    {
+      "day": "2026-12-09",
+      "bets": 13
     }
   ],
   "clv": {
@@ -230,6 +234,123 @@
   },
   "calibration": [],
   "recent_bets": [
+    {
+      "ticker": "KXHIGHAUS-26DEC10-B68.5",
+      "side": "no",
+      "entry": 37,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC10-B66.5",
+      "side": "yes",
+      "entry": 5,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC10-B72.5",
+      "side": "yes",
+      "entry": 2,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC10-T66",
+      "side": "yes",
+      "entry": 2,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC10-T73",
+      "side": "yes",
+      "entry": 1,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC10-B40.5",
+      "side": "yes",
+      "entry": 31,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC10-B42.5",
+      "side": "no",
+      "entry": 52,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC10-B44.5",
+      "side": "no",
+      "entry": 83,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC10-B89.5",
+      "side": "yes",
+      "entry": 5,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC10-B87.5",
+      "side": "no",
+      "entry": 37,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC10-B85.5",
+      "side": "no",
+      "entry": 66,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC10-T90",
+      "side": "yes",
+      "entry": 1,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC10-B51.5",
+      "side": "no",
+      "entry": 46,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
     {
       "ticker": "KXHIGHAUS-26DEC02-B77.5",
       "side": "no",
@@ -334,123 +455,6 @@
       "side": "yes",
       "entry": 13,
       "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHMIA-26DEC02-B80.5",
-      "side": "yes",
-      "entry": 2,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHMIA-26DEC02-B86.5",
-      "side": "yes",
-      "entry": 22,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHNY-26DEC02-B50.5",
-      "side": "no",
-      "entry": 58,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHCHI-26DEC02-B55.5",
-      "side": "no",
-      "entry": 60,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26OCT142000MILLAD-MIL",
-      "side": "yes",
-      "entry": 39,
-      "source": "mlb_edge/pythag-log5",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26OCT122000LADMIL-MIL",
-      "side": "yes",
-      "entry": 48,
-      "source": "mlb_edge/pythag-log5",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26OCT062130MILSD-MIL",
-      "side": "yes",
-      "entry": 45,
-      "source": "mlb_edge/pythag-log5",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26OCT051700CWSCLE-CWS",
-      "side": "yes",
-      "entry": 41,
-      "source": "mlb_edge/pythag-log5",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26OCT052000NYYTB-TB",
-      "side": "yes",
-      "entry": 46,
-      "source": "mlb_edge/pythag-log5",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26OCT041600SDMIL-MIL",
-      "side": "yes",
-      "entry": 56,
-      "source": "mlb_edge/pythag-log5",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26SEP301700CWSHOU-CWS",
-      "side": "yes",
-      "entry": 37,
-      "source": "mlb_edge/pythag-log5",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26SEP301400PHIATL-ATL",
-      "side": "yes",
-      "entry": 51,
-      "source": "mlb_edge/pythag-log5",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXMLBGAME-26SEP271520BALNYY-NYY",
-      "side": "yes",
-      "entry": 54,
-      "source": "mlb_edge/pythag-log5",
       "status": "open",
       "result": null,
       "pnl": null
