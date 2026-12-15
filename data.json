@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-14 18:59 UTC",
+  "generated_utc": "2026-12-15 22:56 UTC",
   "summary": {
-    "total_bets": 184,
+    "total_bets": 198,
     "settled": 0,
-    "open": 184,
+    "open": 198,
     "win_rate": null,
     "pnl_dollars": 0.0,
     "gate_settled_needed": 20
@@ -11,7 +11,7 @@
   "by_source": [
     {
       "source": "weather_v1_calibrated",
-      "bets": 133,
+      "bets": 147,
       "settled": 0,
       "wins": 0,
       "pnl": 0,
@@ -155,12 +155,16 @@
     {
       "day": "2026-12-14",
       "bets": 19
+    },
+    {
+      "day": "2026-12-15",
+      "bets": 14
     }
   ],
   "clv": {
-    "n": 147,
-    "avg": 1.63,
-    "beat_rate": 0.456,
+    "n": 165,
+    "avg": 2.68,
+    "beat_rate": 0.461,
     "values": [
       -36.0,
       -11.0,
@@ -308,11 +312,155 @@
       -7.0,
       1.0,
       -58.0,
-      -82.0
+      -82.0,
+      -34.0,
+      -20.0,
+      -3.0,
+      40.0,
+      -29.0,
+      7.0,
+      99.0,
+      -28.0,
+      73.0,
+      -1.0,
+      1.0,
+      -32.0,
+      41.0,
+      -3.0,
+      99.0,
+      -48.0,
+      35.0,
+      6.0
     ]
   },
   "calibration": [],
   "recent_bets": [
+    {
+      "ticker": "KXHIGHAUS-26DEC16-B67.5",
+      "side": "no",
+      "entry": 34,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC16-B69.5",
+      "side": "yes",
+      "entry": 7,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC16-B71.5",
+      "side": "yes",
+      "entry": 1,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC16-T65",
+      "side": "yes",
+      "entry": 2,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC16-T72",
+      "side": "yes",
+      "entry": 1,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHDEN-26DEC16-B41.5",
+      "side": "yes",
+      "entry": 17,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHDEN-26DEC16-B39.5",
+      "side": "no",
+      "entry": 28,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC16-B33.5",
+      "side": "no",
+      "entry": 30,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC16-B31.5",
+      "side": "yes",
+      "entry": 20,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC16-T31",
+      "side": "yes",
+      "entry": 2,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC16-T78",
+      "side": "yes",
+      "entry": 4,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC16-B75.5",
+      "side": "no",
+      "entry": 42,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC16-B77.5",
+      "side": "yes",
+      "entry": 30,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC16-B73.5",
+      "side": "yes",
+      "entry": 9,
+      "source": "weather_v1_calibrated",
+      "status": "open",
+      "result": null,
+      "pnl": null
+    },
     {
       "ticker": "KXHIGHPHIL-26DEC15-B68.5",
       "side": "yes",
@@ -407,132 +555,6 @@
       "ticker": "KXHIGHDEN-26DEC15-B54.5",
       "side": "no",
       "entry": 66,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHDEN-26DEC15-B48.5",
-      "side": "yes",
-      "entry": 7,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHLAX-26DEC15-T72",
-      "side": "yes",
-      "entry": 3,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHLAX-26DEC15-B72.5",
-      "side": "yes",
-      "entry": 35,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHLAX-26DEC15-B74.5",
-      "side": "no",
-      "entry": 46,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHCHI-26DEC15-T38",
-      "side": "yes",
-      "entry": 3,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHCHI-26DEC15-B35.5",
-      "side": "no",
-      "entry": 52,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHCHI-26DEC15-B37.5",
-      "side": "yes",
-      "entry": 20,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHNY-26DEC15-B66.5",
-      "side": "yes",
-      "entry": 6,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHPHIL-26DEC14-T67",
-      "side": "yes",
-      "entry": 2,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHPHIL-26DEC14-B66.5",
-      "side": "yes",
-      "entry": 38,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHPHIL-26DEC14-B64.5",
-      "side": "no",
-      "entry": 51,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHAUS-26DEC14-B58.5",
-      "side": "yes",
-      "entry": 5,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHAUS-26DEC14-T59",
-      "side": "yes",
-      "entry": 1,
-      "source": "weather_v1_calibrated",
-      "status": "open",
-      "result": null,
-      "pnl": null
-    },
-    {
-      "ticker": "KXHIGHAUS-26DEC14-B56.5",
-      "side": "no",
-      "entry": 52,
       "source": "weather_v1_calibrated",
       "status": "open",
       "result": null,
